@@ -1,0 +1,106 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #7090b3, #7090b3);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+table {
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 100%;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+form table {
+    width: 100%;
+}
+
+label {
+    color: #333;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-top: 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #7090b3;
+    outline: none;
+    box-shadow: 0px 0px 5px rgba(0, 123, 255, 0.5);
+}
+
+.botao-login {
+    background-color: #7090b3;
+    color: white;
+    border: none;
+    padding: 10px 0;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.botao-login:hover {
+    background-color: #244568;
+}
+
+a {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 13px;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+p {
+    color: #888;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+@media (max-width: 480px) {
+    table {
+        padding: 25px 30px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .botao-login {
+        font-size: 14px;
+    }
+}
